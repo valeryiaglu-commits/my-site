@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Валерия Глухарева — веб-дизайнер</title>
+  <meta name="description" content="Разрабатываю сайты, которые доносят ценность вашего предложения и помогают превращать посетителей в клиентов.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Inter (основной), Archivo Black (запасной вместо Murs Gothic), Marck Script (рукописные вставки) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Archivo+Black&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">v.</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="menu" id="menu">
+      <a href="#services">Услуги и цены</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#process">Процесс</a>
+      <a href="#about">Обо мне</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <h1 class="hero__title">Веб-дизайнер</h1>
+      <p class="hero__name">Валерия Глухарева</p>
+      <img class="hero__photo" src="images/hero.webp" alt="Валерия Глухарева" width="892" height="1351">
+      <div class="hero__left">
+        <p>Разрабатываю сайты, которые доносят ценность вашего предложения и помогают превращать посетителей в клиентов</p>
+        <a href="#contacts" class="btn">Связаться</a>
+      </div>
+      <p class="hero__right">Веб-дизайн, маркетинг и UX — три направления, на которых строятся мои работы. Проектирую сайты на основе анализа бизнеса, аудитории и пользовательского поведения</p>
+      <svg class="hero__sign" viewBox="0 0 200 120" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+        <path d="M10 95c30-10 60-60 90-80 20-12 25 5 5 30-20 28-60 55-30 55 25 0 60-40 95-40M60 105c40-10 90-25 130-45"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- БЕГУЩАЯ СТРОКА / СЛОГАН -->
+  <section class="tagline">
+    <div class="container">
+      <p class="tagline__top">Помогаю передавать</p>
+      <p class="tagline__bottom">ценность бизнеса</p>
+      <p class="tagline__script">через визуал</p>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title">Услуги и цены</h2>
+        <svg class="squiggle" viewBox="0 0 200 40" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M2 28c40-20 90-25 150-8 15 4 30 2 44-6M180 10l16 6-12 10"/></svg>
+        <p class="note">Итоговая стоимость проекта зависит от объёма работ, сложности задачи и времени, необходимого на её выполнение</p>
+      </div>
+
+      <div class="services__grid">
+        <article class="service">
+          <h3>Одностраничный сайт</h3>
+          <p>Сайт-визитка / промостраница для микробизнеса, продажи товаров или услуг на одной странице</p>
+          <div class="chips"><span>от 350$</span><span>от 15 дней</span></div>
+          <a href="#contacts" class="btn btn--wide">Оставить заявку</a>
+        </article>
+
+        <article class="service">
+          <h3>Многостраничный сайт</h3>
+          <p>Сайт из нескольких страниц, подробнее рассказывающий об услуге, компании, бизнесе</p>
+          <div class="chips"><span>от 450$</span><span>от 30 дней</span></div>
+          <a href="#contacts" class="btn btn--wide">Оставить заявку</a>
+        </article>
+
+        <div class="services__quote">Качественные проекты для верных клиентов открывают двери для новых возможностей</div>
+
+        <article class="service">
+          <h3>Интернет-магазин</h3>
+          <p>Сайт для продажи товаров с подключением всех необходимых интеграций (корзина, каталог и т.д.)</p>
+          <div class="chips"><span>от 600$</span><span>от 15 дней</span></div>
+          <a href="#contacts" class="btn btn--wide">Оставить заявку</a>
+        </article>
+
+        <article class="service">
+          <h3>Индивидуальные услуги</h3>
+          <p>Разработка дизайна презентаций, каталога, упаковок, визиток и пр.</p>
+          <div class="chips"><span>от 50$</span><span>от 3 дней</span></div>
+          <a href="#contacts" class="btn btn--wide">Оставить заявку</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОРТФОЛИО -->
+  <section class="section section--blue" id="portfolio">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="title title--light">Портфолио</h2>
+        <p class="note note--light">Все услуги для вашего проекта — от идеи и стратегии до готового сайта</p>
+      </div>
+
+      <div class="portfolio">
+        <article class="work">
+          <div class="work__img"><img src="images/p1.webp" alt="Интернет-магазин корейской косметики" loading="lazy"></div>
+          <div class="work__body">
+            <span class="work__tag">Web-дизайн</span>
+            <h3>Интернет-магазин корейской косметики</h3>
+            <p>Разработано: 2026 г.</p>
+            <a href="#" class="work__link">Полный проект</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <div class="work__img"><img src="images/p2.webp" alt="Интернет-витрина товаров Artelika" loading="lazy"></div>
+          <div class="work__body">
+            <span class="work__tag">Web-дизайн</span>
+            <h3>Интернет-витрина товаров Artelika</h3>
+            <p>Разработано: 2026 г.</p>
+            <a href="#" class="work__link">Полный проект</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <div class="work__img"><img src="images/p3.webp" alt="Лендинг для сантехнической компании" loading="lazy"></div>
+          <div class="work__body">
+            <span class="work__tag">Web-дизайн</span>
+            <h3>Лендинг для сантех. компании</h3>
+            <p>Разработано: 2025 г.</p>
+            <a href="#" class="work__link">Полный проект</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <div class="work__img"><img src="images/p4.webp" alt="Каталог промышленного оборудования" loading="lazy"></div>
+          <div class="work__body">
+            <span class="work__tag">Print-дизайн</span>
+            <h3>Каталог промышленного оборудования</h3>
+            <p>Разработано: 2026 г.</p>
+            <a href="#" class="work__link">Полный проект</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <div class="work__img"><img src="images/p5.webp" alt="Упаковка продукции KOOGO" loading="lazy"></div>
+          <div class="work__body">
+            <span class="work__tag">Print-дизайн</span>
+            <h3>Упаковка продукции KOOGO</h3>
+            <p>Разработано: 2024–2025 г.</p>
+            <a href="#" class="work__link">Полный проект</a>
+          </div>
+        </article>
+
+        <article class="work">
+          <div class="work__img"><img src="images/p6.webp" alt="Каталог домов 3D печать" loading="lazy"></div>
+          <div class="work__body">
+            <span class="work__tag">Print-дизайн</span>
+            <h3>Каталог домов 3D печать</h3>
+            <p>Разработано: 2026 г.</p>
+            <a href="#" class="work__link">Полный проект</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Замените ссылку на свой Telegram -->
+      <a href="https://t.me/your_nick" class="btn btn--white btn--full" target="_blank" rel="noopener">Перейти в чат</a>
+    </div>
+  </section>
+
+  <!-- ПРОЦЕСС -->
+  <section class="section process" id="process">
+    <div class="container process__inner">
+      <div class="process__head">
+        <h2 class="title">Чёткий процесс<br><span class="blue">от идеи до результата</span></h2>
+        <svg class="process__swirl" viewBox="0 0 200 420" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M180 10C80 60 20 130 40 200c15 55 120 20 100 120-5 30-40 60-70 80M30 380l40 20-30 15"/></svg>
+      </div>
+
+      <ul class="steps" id="steps">
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">01</span><span class="name">Брифинг</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Назначаем созвон, я задаю вопросы о вашем бизнесе, чтобы чётко понимать цели проекта, UX, конкурентов и платёжные пожелания, обсуждаем сроки и бюджет.</p></div>
+        </li>
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">02</span><span class="name">Договор</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Заключаем договор, вы вносите предоплату в размере 30% и я начинаю работу над проектом.</p></div>
+        </li>
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">03</span><span class="name">Аналитика</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Изучаю нишу и топ-5 конкурентов, составляю конкурентный анализ, определяю УТП и вашу визуальную стратегию.</p></div>
+        </li>
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">04</span><span class="name">Прототип</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Создаю прототип сайта (без дизайна). Продумываю логику переходов и расположение блоков, со вкладками структуры с вами.</p></div>
+        </li>
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">05</span><span class="name">Дизайн</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Разрабатываю 3 варианта главной страницы: подбираю шрифты, цвета, актуальный стиль, делаю акценты на важных элементах.</p></div>
+        </li>
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">06</span><span class="name">Разработка сайта</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Переношу дизайн в Tilda и передаю макет разработчику.</p></div>
+        </li>
+        <li class="step">
+          <button class="step__btn" aria-expanded="false"><span class="num">07</span><span class="name">Запуск проекта</span><span class="plus">+</span></button>
+          <div class="step__text"><p>Тестирую на ошибки и скорость загрузки. После запуска сайта я даю вам чёткую инструкцию по редактированию блоков и 2 недели бесплатной поддержки.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section class="section section--blue" id="about">
+    <div class="container">
+      <h2 class="title title--light">Обо мне</h2>
+
+      <div class="about">
+        <img class="about__photo" src="images/about.webp" alt="Валерия Глухарева" loading="lazy">
+
+        <div class="about__card">
+          <div class="about__top">
+            <p>Моя цель — создавать продукты, которые автоматизируют задачи, упрощают жизнь пользователям и вызывают правильную ассоциацию с брендом</p>
+            <span class="about__logo">v.</span>
+          </div>
+          <div class="stats">
+            <div><b data-count="3">3</b><i>+</i><span>Лет создаю сайты и развиваюсь</span></div>
+            <div><b data-count="60">60</b><i>+</i><span>Успешно реализованных проектов</span></div>
+            <div><b data-count="90">90</b><i>%</i><span>Клиентов возвращаются ко мне с новой задачей</span></div>
+          </div>
+        </div>
+
+        <div class="about__text">
+          <p>Меня зовут Валерия, и у меня более 3 лет создаю дизайн для сайтов, лендингов и печатной продукции.</p>
+          <p>За это время я поработала с разными проектами: от небольших бизнесов и личных брендов до компаний с собственными продуктами и услугами.</p>
+          <p>Занимаюсь веб-дизайном, UX/UI и графикой. Разрабатываю дизайн страниц, продумываю структуру сайтов, подбираю шрифты, цвета и изображения, готовлю макеты к разработке или печати.</p>
+          <p>Люблю свою работу, постоянно учусь новому и с интересом берусь за проекты, в которых можно попробовать что-то новое.</p>
+        </div>
+        <a href="https://t.me/your_nick" class="btn btn--white about__btn" target="_blank" rel="noopener">Перейти в чат</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section reviews" id="reviews">
+    <svg class="star star--l" viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg>
+    <svg class="star star--r" viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg>
+    <div class="container">
+      <h2 class="title">Отзывы</h2>
+      <div class="reviews__grid">
+        <div class="rev"><img src="images/r1.webp" alt="Отзыв клиента Nastya" loading="lazy"></div>
+        <div class="rev"><img src="images/r3.webp" alt="Отзыв клиента Диана" loading="lazy"></div>
+        <div class="rev"><img src="images/r5.webp" alt="Отзыв клиента" loading="lazy"></div>
+        <div class="rev"><img src="images/r2.webp" alt="Сообщение в чате" loading="lazy"></div>
+        <div class="rev"><img src="images/r4.webp" alt="Отзыв клиента Grey" loading="lazy"></div>
+        <div class="rev"><img src="images/r6.webp" alt="Отзыв клиента Анастасия" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section section--blue contacts" id="contacts">
+    <div class="container contacts__inner">
+      <h2 class="title title--light">Как со мной<br>связаться?</h2>
+      <div class="contacts__info">
+        <a href="mailto:valeryiaglu.design@gmail.com">valeryiaglu.design@gmail.com</a>
+        <p>Беларусь, Минск</p>
+      </div>
+      <ul class="socials">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://t.me/your_nick" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="https://behance.net/" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- декоративная звезда -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="g" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#6b7280"/><stop offset="1" stop-color="#050505"/></radialGradient>
+      <symbol id="star" viewBox="0 0 100 100"><path d="M50 0C54 32 68 46 100 50 68 54 54 68 50 100 46 68 32 54 0 50 32 46 46 32 50 0Z" fill="url(#g)"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
